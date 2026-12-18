@@ -1,8 +1,8 @@
 {
   "workflow": "Run trends pipeline (weekly, no trending score)",
-  "last_success_at": "2026-12-12T02:36:58.343911Z",
-  "run_id": 48920207273,
-  "run_number": 39,
+  "last_success_at": "2026-12-18T15:51:32.287599Z",
+  "run_id": 50331166669,
+  "run_number": 40,
   "ref_name": "main",
-  "sha": "d1528fd8374e1907c99110da443361f4feeaa84b"
+  "sha": "730decee5c79964fb7c49470afbaefbc29f35967"
 }
